@@ -1,8 +1,8 @@
 # Ci Eye
 
 ## Building
-`git clone git://github.com/netmelody/ci-eye.git
-ant jar`
+    git clone git://github.com/netmelody/ci-eye.git
+    ant jar
 
 ## Installation
 none
