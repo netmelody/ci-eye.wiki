@@ -8,7 +8,7 @@
 none
 
 ## Running
-`java -jar ci-eye.jar 8888`
+    java -jar ci-eye.jar 8888
 
 ## Configuration
 * settings are stored in the `.ci-eye/` directory, found in your home directory
