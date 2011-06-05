@@ -1,7 +1,7 @@
 # Ci Eye
 
 ## Building
-* check-out source
+* `git clone git://github.com/netmelody/ci-eye.git`
 * `ant jar`
 
 ## Installation
