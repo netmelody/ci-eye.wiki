@@ -1,7 +1,7 @@
 # Ci Eye
 
 ## Downloading
-Release downloads are available here: [https://github.com/netmelody/ci-eye/archives/master]
+Release downloads are available here: https://github.com/netmelody/ci-eye/archives/master
 
 To obtain and build the latest source perform the following:
     git clone git://github.com/netmelody/ci-eye.git
