@@ -24,6 +24,7 @@ That's it? You bet.
 
 ## Configuration
 Just a little bit -- even I can stay awake.
+
 * settings are stored in the `.ci-eye/` directory, found in your home directory
 * `views.txt` defines the views that are presented on the radiator
 * `pictures.txt` defines pictures displayed for committers, with the `pictures/` sub-directory storing the images themselves
