@@ -1,6 +1,6 @@
 ![CI-Eye logo](https://raw.github.com/netmelody/ci-eye/master/logo.png)
 ## About
-Ci-Eye is an infrastructure agnostic Continuous Integration build radiator requiring no installation and almost no set-up. How cool is that?
+CI-Eye is an infrastructure agnostic Continuous Integration build radiator requiring no installation and almost no set-up. How cool is that?
 
 CI-Eye talks to many different CI servers through their public APIs (so no plug-ins required). Currently, support is offered for Hudson, Jenkins, and TeamCity, with plans for expansion to include other favourites.
 
@@ -34,7 +34,7 @@ Just a little bit -- even I can stay awake.
 ![Demo Mode](https://raw.github.com/netmelody/ci-eye/master/screenshots/demo.png)
 
 ## Acknowledgements
-Thanks to [@codebetterCI](http://twitter.com/#!/codebetterCI) for hosting a TeamCity CI project for Ci-Eye itself -- http://teamcity.codebetter.com/project.html?projectId=project139&guest=1
+Thanks to [@codebetterCI](http://twitter.com/#!/codebetterCI) for hosting a TeamCity CI project for CI-Eye itself -- http://teamcity.codebetter.com/project.html?projectId=project139&guest=1
 
 ## License
 Copyright &copy; 2011-, [Tom Denley](https://github.com/scarytom). Licensed under [Apache 2 License](https://raw.github.com/netmelody/ci-eye/master/LICENSE).
