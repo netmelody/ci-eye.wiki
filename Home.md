@@ -1,19 +1,29 @@
 ![CI-Eye logo](https://github.com/netmelody/ci-eye/raw/master/logo.png)
-## Downloading
-Release downloads are available here: <https://github.com/netmelody/ci-eye/archives/master>
+## About
+Ci-Eye is an infrastructure agnostic Continuous Integration build radiator requiring no installation and almost no set-up. How cool is that?
 
-To obtain and build the latest source perform the following:
+CI-Eye talks to many different CI servers through their public APIs (so no plug-ins required). Currently, support is offered for Hudson, Jenkins, and TeamCity, with plans for expansion to include other favourites.
+
+CI-Eye runs as a standalone web application, so just spin up the jar and launch your favourite web browser. Done.
+
+## Downloading
+You can grab the latest stable release here: <https://github.com/netmelody/ci-eye/archives/master>
+
+If you want to obtain (and build) the latest source code, perform the following:
 
     git clone git://github.com/netmelody/ci-eye.git
     ant jar
 
 ## Installation
-none
+None. No, really.
 
 ## Running
     java -jar ci-eye.jar 8888
 
+That's it? You bet.
+
 ## Configuration
+Just a little bit -- even I can stay awake.
 * settings are stored in the `.ci-eye/` directory, found in your home directory
 * `views.txt` defines the views that are presented on the radiator
 * `pictures.txt` defines pictures displayed for committers, with the `pictures/` sub-directory storing the images themselves
