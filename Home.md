@@ -1,4 +1,5 @@
-# ![CI-Eye logo](https://github.com/netmelody/ci-eye/blob/master/logo.png)CI Eye
+![CI-Eye logo](https://github.com/netmelody/ci-eye/raw/master/logo.png)
+# CI Eye
 
 ## Downloading
 Release downloads are available here: <https://github.com/netmelody/ci-eye/archives/master>
