@@ -7,7 +7,7 @@ CI-Eye talks to many different CI servers through their public APIs (so no plug-
 CI-Eye runs as a standalone web application, so just spin up the jar and launch your favourite web browser. Done.
 
 ## Downloading
-You can grab the latest stable release here: <https://github.com/netmelody/ci-eye/archives/master>
+You can grab the latest stable release here: <https://github.com/netmelody/ci-eye/downloads>
 
 If you want to obtain (and build) the latest source code, perform the following:
 
