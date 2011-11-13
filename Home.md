@@ -15,7 +15,7 @@ None. No, really.
 ## Running
     java -jar ci-eye.jar 8888
 
-That's it? You bet.
+That's it? You bet -- just fire up a browser and hit `http://localhost:8888/` and you're away.
 
 ## Configuration
 Just a little bit -- even I can stay awake.
