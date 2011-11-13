@@ -9,11 +9,6 @@ CI-Eye runs as a standalone web application, so just spin up the jar and launch 
 ## Downloading
 You can grab the latest stable release here: <https://github.com/netmelody/ci-eye/downloads>
 
-If you want to obtain (and build) the latest source code, perform the following:
-
-    git clone git://github.com/netmelody/ci-eye.git
-    ant jar
-
 ## Installation
 None. No, really.
 
@@ -33,8 +28,16 @@ Just a little bit -- even I can stay awake.
 ## Screenshots
 ![Demo Mode](https://raw.github.com/netmelody/ci-eye/master/screenshots/demo.png)
 
+## Building From Source
+If you want to obtain (and build) the latest source code, perform the following:
+
+    git clone git://github.com/netmelody/ci-eye.git
+    ant jar
+
 ## Acknowledgements
 Thanks to [@codebetterCI](http://twitter.com/#!/codebetterCI) for hosting a TeamCity CI project for CI-Eye itself -- http://teamcity.codebetter.com/project.html?projectId=project139&guest=1
+
+Thanks to [TIM Group](http://www.timgroup.com), my employer, for their help and support -- and for being live guinea-pigs for CI-Eye.
 
 ## License
 Copyright &copy; 2011-, [Tom Denley](https://github.com/scarytom). Licensed under [Apache 2 License](https://raw.github.com/netmelody/ci-eye/master/LICENSE).
