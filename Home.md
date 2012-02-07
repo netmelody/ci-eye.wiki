@@ -1,4 +1,4 @@
-![CI-Eye logo](https://raw.github.com/netmelody/ci-eye/master/logo.png)_because it's not easy being green_
+![CI-Eye logo](https://raw.github.com/netmelody/ci-eye/master/doc/images/logo.png)_because it's not easy being green_
 ## About
 CI-Eye is an infrastructure agnostic Continuous Integration build radiator requiring no installation and almost no set-up. How cool is that?
 
