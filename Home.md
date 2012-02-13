@@ -26,7 +26,7 @@ Just a little bit -- even I can stay awake.
 * `logging.properties` defines the logging settings for the server, with log files usually stored in the `logs/` sub-directory
 
 ## Screenshots
-![Demo Mode](https://raw.github.com/netmelody/ci-eye/master/screenshots/demo.png)
+![Demo Mode](https://raw.github.com/netmelody/ci-eye/master/doc/screenshots/demo.png)
 
 ## Building From Source
 If you want to obtain (and build) the latest source code, perform the following:
