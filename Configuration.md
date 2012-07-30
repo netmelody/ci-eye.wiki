@@ -3,7 +3,7 @@ CI-Eye stores its configuration in a series of files held in the `.ci-eye` direc
 ## Views
 CI-Eye is designed around the concept of views, each of which is intended to be radiated independently.  A given view can contain information aggregated from multiple Continuous Integration servers.
 
-Views are configured in the `views.txt` file, and are presented in a menu on the welcome page your CI-Eye server.  The sample views file looks like this:
+Views are configured in the `views.txt` file, and are presented in a menu on the welcome page of your CI-Eye server.  The sample views file looks like this:
 
 ```text
 [CI-Eye Demo]
