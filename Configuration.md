@@ -21,12 +21,12 @@ This file configures two views, the first being a demonstration view and the sec
 A view is configured with a name, which forms both the menu entry on the CI-Eye welcome page, and the URL to access the corresponding radiator.  In the configuration file, a view name appears in square brackets like this: `[My View Name]`.
 
 Immediately following a view name are one or more lines defining the content for that view.  Each of these lines follows a three-part structure, with each part separated with a pipe `|` character:
-1. The type of CI server to talk to (one of `HUDSON`, `JENKINS`, or `TEAMCITY`)
-2. The **base** URL of the CI server to talk to. This should **not** include a trailing slash.
-3. The name of the view/project to radiate build data for. Different CI servers have various names for this concept, but will have some way to identify a collection of related build targets.
+  1. The type of CI server to talk to (one of `HUDSON`, `JENKINS`, or `TEAMCITY`)
+  2. The **base** URL of the CI server to talk to. This should **not** include a trailing slash.
+  3. The name of the view/project to radiate build data for. Different CI servers have various names for this concept, but will have some way to identify a collection of related build targets.
 
 ## Pictures
-CI-Eye is very keen that you display pictures for your committers, so that passers-by can see who is checking in.  This really gives a sense of what's going on in the codebase, and helps teams to gel.
+CI-Eye is very keen that you display pictures for your committers, so that passers-by can see who is checking in.  This really gives a sense of what is going on in the codebase, and helps teams to gel.
 
 Pictures are configured in the `pictures.txt` file, and served from the `pictures` sub-directory.  The sample pictures file looks like this:
 ```text
@@ -42,6 +42,12 @@ stupid
 
 [gravatar:john.doe@domain.com]
 john
+
+[doh.png]
+-doh-
+
+[all-green.gif]
+-all-green-
 ```
 
 ## Logging
