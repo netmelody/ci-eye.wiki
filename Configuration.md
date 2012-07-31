@@ -23,7 +23,7 @@ A view is configured with a name, which forms both the menu entry on the CI-Eye 
 Immediately following a view name are one or more lines defining the content for that view.  Each of these lines follows a three-part structure, with each part separated with a pipe `|` character:
   1. The type of CI server to talk to (one of `HUDSON`, `JENKINS`, or `TEAMCITY`)
   2. The **base** URL of the CI server to talk to. This should **not** include a trailing slash.
-  3. The name of the view/project to radiate build data for. Different CI servers have various names for this concept, but will have some way to identify a collection of related build targets.
+  3. The name of the view/project to radiate build data for. Different CI servers have various names for this concept, but each will have some way to identify a collection of related build targets.
 
 ## Pictures
 CI-Eye is very keen that you display pictures for your committers, so that passers-by can see who is checking in.  This really gives a sense of what is going on in the codebase, and helps teams to gel.
@@ -37,7 +37,6 @@ vimpaler
 dracula
 
 [stupid.png]
--stupid-
 stupid
 
 [gravatar:john.doe@domain.com]
@@ -50,4 +49,29 @@ john
 -all-green-
 ```
 
+A picture is configured with a handle, which informs CI-Eye where to obtain an image to display.  In the configuration file, a picture handle appears in square brackets like this: `[my_picture.png]`.  Currently, two picture sources are supported: a picture filename (`.png` `.jpg` or `.gif`) corresponding to a file in the `pictures` sub-directory; or a [Gravatar](http://www.gravatar.com) avatar, defined by the `gravatar:` prefix followed by an email address (e.g. `[gravatar:john.doe@domain.com]`).
+
+Immediately following a picture handle are one or more lines defining the keywords corresponding to that picture.  CI-Eye intelligently scans check-in comments, scm usernames, and machine hostnames, looking for occurrences of these handles.  When it discovers a match, it presents the corresponding image on the radiator.
+
+When modifying the pictures.txt file to add a new picture (or change an existing one) a CI-Eye restart is **not** required.  However, once CI-Eye has analysed a given build, and applied pictures to it, it will not re-analyse that build again, so your changes will take effect over a period of time -- depending on how fast and frequent your builds are.
+
 ## Logging
+CI-Eye can log error, warning, and information messages relating to its operation.  By default, warnings (and above) are logged to a rolling log file in the `logs` sub-directory.  The configuration for CI-Eye logging is found in the `logging.properties` file, which initially looks like this:
+
+```
+handlers = java.util.logging.FileHandler
+#handlers = java.util.logging.ConsoleHandler
+#handlers = java.util.logging.FileHandler, java.util.logging.ConsoleHandler
+
+.level= WARNING
+
+java.util.logging.FileHandler.pattern = %h/.ci-eye/logs/server%u.log
+java.util.logging.FileHandler.limit = 50000
+java.util.logging.FileHandler.count = 3
+java.util.logging.FileHandler.formatter = java.util.logging.XMLFormatter
+
+java.util.logging.ConsoleHandler.level = WARNING
+java.util.logging.ConsoleHandler.formatter = java.util.logging.SimpleFormatter
+```
+
+This is a standard Log4J configuration file, so you should refer to Log4J documentation for this.  After changing the logging configuration file, you will need to restart the CI-Eye server before observing the effects.
