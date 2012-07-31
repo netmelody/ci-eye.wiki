@@ -55,6 +55,8 @@ Immediately following a picture handle are one or more lines defining the keywor
 
 When modifying the pictures.txt file to add a new picture (or change an existing one) a CI-Eye restart is **not** required.  However, once CI-Eye has analysed a given build, and applied pictures to it, it will not re-analyse that build again, so your changes will take effect over a period of time -- depending on how fast and frequent your builds are.
 
+There are two "special" picture keywords that should always be present in your pictures file: `-all-green-` and `-doh-`.  These keywords correspond to the images that CI-Eye displays in the special circumstances of "all builds are green, and nothing is building" and "something catastrophic has occurred, and someone has flagged a 'doh!' moment" respectively.  You can define your own pictures for these two scenarios (by changing the handle in square brackets), but you should always have an image bound to these two special keywords.
+
 ## Logging
 CI-Eye can log error, warning, and information messages relating to its operation.  By default, warnings (and above) are logged to a rolling log file in the `logs` sub-directory.  The configuration for CI-Eye logging is found in the `logging.properties` file, which initially looks like this:
 
