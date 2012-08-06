@@ -6,26 +6,27 @@ CI-Eye talks to many different CI servers through their public APIs (so no plug-
 
 CI-Eye runs as a standalone web application, so just spin up the jar and launch your favourite web browser. Done.
 
+**CI-Eye is fun**, and that's really important for your radiator... There are pictures everywhere, which really gets your team going.
+
 ## Downloading
-You can grab the latest stable release here: <https://github.com/netmelody/ci-eye/downloads>
+Grab the latest stable release here: <https://github.com/netmelody/ci-eye/downloads>
 
 ## Installation
-None. No, really.
+None. No, *really*. Just run the Jar, that's all:
 
-## Running
     java -jar ci-eye.jar 8888
 
-That's it? You bet -- just fire up a browser and hit `http://localhost:8888/` and you're away.
+That's it? You bet -- now just fire up a browser and hit `http://localhost:8888/` and you're away.
 
 ## Configuration
 Just a little bit -- even I can stay awake.
 
 * settings are stored in the `.ci-eye/` directory, found in your home directory
 * `views.txt` defines the views that are presented on the radiator
-* `pictures.txt` defines pictures displayed for committers, with the `pictures/` sub-directory storing the images themselves
-* `logging.properties` defines the logging settings for the server, with log files usually stored in the `logs/` sub-directory
+* `pictures.txt` defines pictures displayed for committers, with the `pictures/` sub-directory storing the images themselves (or you can use Gravatar if you like)
+* `logging.properties` defines the logging settings, with log files usually stored in the `logs/` sub-directory
 
-A more in-depth discussion of configuration can be found [[here|Configuration]].
+For the keen amongst us, there is some [[in-depth documentation of configuration|Configuration]].
 
 ## Screenshots
 ![Demo Mode](https://raw.github.com/netmelody/ci-eye/master/doc/screenshots/demo.png)
@@ -37,7 +38,7 @@ If you want to obtain (and build) the latest source code, perform the following:
     ant jar
 
 ## Acknowledgements
-Thanks to [@codebetterCI](http://twitter.com/#!/codebetterCI) for hosting a TeamCity CI project for CI-Eye itself -- http://teamcity.codebetter.com/project.html?projectId=project139&guest=1
+Thanks to [@codebetterCI](http://twitter.com/#!/codebetterCI) for hosting a TeamCity CI project for CI-Eye itself -- see [http://teamcity.codebetter.com/](http://teamcity.codebetter.com/project.html?projectId=project139&guest=1)
 
 Thanks to [TIM Group](http://www.timgroup.com), my employer, for their help and support -- and for being live guinea-pigs for CI-Eye.
 
