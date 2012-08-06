@@ -25,6 +25,16 @@ Immediately following a view name are one or more lines defining the content for
   2. The **base** URL of the CI server to talk to. This should **not** include a trailing slash.
   3. The name of the view/project to radiate build data for. Different CI servers have various names for this concept, but each will have some way to identify a collection of related build targets.
 
+### Access to secured CI servers
+By default, CI-Eye assumes unauthenticated (guest) access to the CI servers that it talks to.  If your CI server requires a login for access, then you should specify the corresponding username and password as an additional two parameters at the end of the content line.  You might want to create a dedicated account for CI-Eye on your server.
+
+For example, if your username was `radiator` and your password was `let-me-in` then you might configure a view like this:
+```text
+[My View]
+TEAMCITY|https://ciserver.example.com|My Product|radiator|let-me-in
+```
+N.B. If you wish to use the CI-Eye feature allowing builds to be marked as "Under Investigation", and you use TeamCity, then you will need to create an account, as the TeamCity guest account does not allow write access.
+
 ## Pictures
 CI-Eye is very keen that you display pictures for your committers, so that passers-by can see who is checking in.  This really gives a sense of what is going on in the codebase, and helps teams to gel.
 
