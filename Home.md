@@ -23,7 +23,7 @@ Just a little bit -- even I can stay awake.
 
 * settings are stored in the `.ci-eye/` directory, found in your home directory
 * `views.txt` defines the views that are presented on the radiator
-* `pictures.txt` defines pictures displayed for committers, with the `pictures/` sub-directory storing the images themselves (or you can use Gravatar if you like)
+* `pictures.txt` defines committer pics, with the `pictures/` sub-directory storing the images (or you can use Gravatar)
 * `logging.properties` defines the logging settings, with log files usually stored in the `logs/` sub-directory
 
 For the keen amongst us, there is some [[in-depth documentation of configuration|Configuration]].
